@@ -1,0 +1,16 @@
+{
+  "default": {
+    "failFast": false,
+    "require": [
+      "src/steps/*.js",
+      "src/locators/*.js",
+      "src/actions/*.js",
+      "src/tasks/*.js",
+      "support/*.js"
+    ],
+    "format": ["allure-cucumberjs/reporter"],
+    "formatOptions": {
+      "resultsDir": "output/allure-results"
+    }
+  }
+}

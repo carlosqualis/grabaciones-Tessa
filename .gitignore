@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules
+package-lock.json
+
+# Environment / secrets
+.env
+.env.local
+*.env
+
+# Test output
+/output
+/screenshots
+/videos
+/tests
+*.png
+*.webm
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Claude / IA - solo local
+.claude/
+CLAUDE.md
+memory/
+*.claude.json
