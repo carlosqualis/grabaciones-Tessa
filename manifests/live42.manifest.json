@@ -1,0 +1,20 @@
+{
+  "moduleName": "live42",
+  "specVersion": "1.0",
+  "generatedBy": "tessa-recorder",
+  "generationMode": "assisted",
+  "sourceType": "import",
+  "moduleType": "functional",
+  "createdAt": "2026-07-13T17:45:22.029Z",
+  "generatedAt": "2026-07-13T17:45:22.038Z",
+  "generator": "tessa-codegen-v1",
+  "files": [
+    "src/pages/locators/mdpServletLoginmisdatospersonalesPage.locators.js",
+    "src/pages/actions/mdpServletLoginmisdatospersonalesPage.actions.js",
+    "src/pages/task/mdpServletLoginmisdatospersonalesPage.task.js",
+    "src/step_definitions/live42.Steps.js",
+    "Features/live42.feature",
+    "data/live42.json"
+  ],
+  "tessaScenarioId": "scenario_9330"
+}
